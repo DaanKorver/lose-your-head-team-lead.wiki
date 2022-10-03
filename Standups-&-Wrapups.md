@@ -10,6 +10,8 @@ Nadat ik alle standups had gedaan ben ik bezig geweest met het inschieten van is
 ![image](https://user-images.githubusercontent.com/30351629/193442805-29ae3fea-8f5d-4414-b04c-c6d354203f8f.png)
 
 ## Maandag Standup - 3 oktober 2022
+Vergeleken met vrijdag is er niet heel veel veranderd. Sommige zijn iets verder met code en andere blijven nog hangen in het design. Dinsdag 4 oktober hebben de studenten een gesprek met de opdrachtgever. Hier gaat het duidelijk worden wat voor content ze moeten gebruiken op de website. Daarnaast is dit voor sommige studenten het moment om hun designs te laten zien en vragen om feedback.
+
 ## Woensdag Standup - 5 oktober 2022
 ## Vrijdag Wrapup - 7 oktober 2022
 ## Maandag Standup - 10 oktober 2022
