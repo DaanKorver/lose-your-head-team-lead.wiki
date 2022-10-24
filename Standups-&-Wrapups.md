@@ -22,4 +22,9 @@ Vandaag ben ik langs iedereen gegaan om te vragen of ze nog vast liepen met code
 Vandaag zijn de studenten druk bezig met bouwen en heb ik geprobeerd mensen te helpen waar nodig was. Aangezien het de laatse week is heb ik het advies te geven om zich vooral de richten om de grote onderdelen en de minor details voor het laatst te bewaren.
 
 ## Woensdag Standup - 12 oktober 2022
+Dit was een van de laatste dagen dat de studenten konden werken aan het project. Ik heb bij iedereen gekeken hoe het ging en het kwam er op neer dat het vooral de laatste puntjes op de "i" zetten was. Ik heb hier en daar nog wat studenten geholpen met code vragen.
+
 ## Vrijdag Wrapup - 14 oktober 2022
+Vandaag kwamen de opdrachtgevers langs om te kijken bij de studenten. We hadden een tafel neer gezet met alle laptops en hebben de opdrachtgevers laten zien wat alle studenten hebben gebouwd de afgelopen 3 weken. De opdrachtgever was zeer blij met de resultaten.
+
+Na de zogenaamde show and tell zijn we bezig geweest met het kijken naar het project board. We kwamen tot conclusie dat geen van de user stories "echt" af waren maar dat er wel veel progressie is gemaakt. Daarnaast heb ik samen met Cyd en de studenten nog gekeken of er nog nieuwe user stories zijn ontstaan. Dit was het geval dus zijn we deze user stories gaan toevoegen aan het project board.
